@@ -1,0 +1,5 @@
+# PLY point cloud / 3DGS data
+*.ply
+
+# macOS
+.DS_Store
